@@ -1,0 +1,31 @@
+## A calculator script designed to take in one string and return the result as a float
+import re
+
+#idea:
+
+# def quick calc (string) -> float
+# split string into list of numbers and opperators using method
+# last = 0
+# next = 0
+# operator = '+'
+# count = 1
+# current = 0
+#     for (items in list)
+#         if (count = 1)
+#             current = item
+#             count + 1
+#         elif(item in list = operator)
+#             if item =  '+'
+#                operator = '+'
+#         etc
+        
+
+#         elif (item in string = number)
+#             if operator = '+'
+#                 current = current + item
+#         etc
+
+#     return current
+
+# return current
+
